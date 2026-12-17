@@ -31,8 +31,20 @@ Step 8:
 Publish the website on localhost.
 
 PROGRAM :
+Implemented the **CAMU Schedule** responsive student timetable webpage (`index.html`) using **Bootstrap 5.3.3 CDN only** (zero custom CSS):
+- Bootstrap Navbar (`navbar navbar-expand-lg navbar-dark bg-primary`) displaying **CAMU Schedule**.
+- Responsive timetable wrapped in `.table-responsive` using `table`, `table-bordered`, `table-striped`, and `table-hover`.
+- Personalized header badge and footer displaying **Chamunda S**.
+
+### How to Run
+1. Open `index.html` in any modern web browser (internet connection required for Bootstrap CDN).
+
+### Repository
+- GitHub: https://github.com/Chamunda-txt/FWAD-EX-08
 
 OUTPUT:
+
+![CAMU Schedule Bootstrap Output](screenshots/experiment-08-output.png)
 
 RESULT:
 A responsive, visually appealing student slot Timetable/Schedule web page using Bootstrap was designed successfully.
